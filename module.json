@@ -2,17 +2,17 @@
   "id": "zft-dice",
   "title": "ZFT Dice",
   "description": "Adds Zantor Old and the theme-driven Zantor's Realms dice systems, including the per-die Classic Rainbow theme, to Dice So Nice.",
-  "version": "1.4.2",
+  "version": "14.0.0-dev.1",
   "authors": [
     {
       "name": "Luvac Zantor"
     }
   ],
   "compatibility": {
-    "minimum": "13",
-    "verified": "13"
+    "minimum": "14",
+    "maximum": "14"
   },
-  "scripts": [
+  "esmodules": [
     "scripts/zft-dice.js"
   ],
   "packs": [],
@@ -24,7 +24,7 @@
         "id": "dice-so-nice",
         "type": "module",
         "compatibility": {
-          "minimum": "5.3.4"
+          "minimum": "6.4.5"
         }
       }
     ]

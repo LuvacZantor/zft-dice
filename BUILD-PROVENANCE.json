@@ -1,0 +1,419 @@
+{
+  "module": "zft-dice",
+  "version": "14.0.0-dev.1",
+  "baseRepository": "LuvacZantor/zft-dice",
+  "baseBranch": "develop-v14",
+  "baseCommit": "0160ecccc0430c077e2b7d1170565d43bdbecd71",
+  "lastSourceCommit": "fbfa00a94e67bf3283f4bf8dcb3ea87452326b16",
+  "baseVersion": "1.4.2",
+  "sourceCommit": null,
+  "sourceState": "Local uncommitted V14 candidate; no GitHub changes",
+  "created": "2026-12-02T13:23:34.997138-05:00",
+  "baselineFiles": [
+    {
+      "path": "LICENSE",
+      "bytes": 1069,
+      "gitBlobSha": "bd94e2af2e17272c2afb446f315a44926602362c",
+      "sha256": "b1e011e213bf927fda561cb53f79c6790c411393a1d3f7db027461af95ac45c6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1692,
+      "gitBlobSha": "6b99c5f7968fe1fd86397f884ebb7b3b93a984d4",
+      "sha256": "0a50c358cbe909a16fc80ebfdcc29a8b5377524406a8296351c2e5011638741b"
+    },
+    {
+      "path": "assets/2d.glb",
+      "bytes": 386268,
+      "gitBlobSha": "f800c594d1476da6e479e724ba9a8c562d251e6b",
+      "sha256": "3365cb1ca9a07bb615058d0f8da3623ad33e4e37acc46b8dbf01ee8111d24a53"
+    },
+    {
+      "path": "assets/chanced10.glb",
+      "bytes": 2457440,
+      "gitBlobSha": "0ba87be8475e54723de812ba604520ddf6a7b050",
+      "sha256": "e8f469f18f76e64edc891e12976cd17e3476b910fc70d964465dabdb102eeee0"
+    },
+    {
+      "path": "assets/chanced10x2.glb",
+      "bytes": 2445772,
+      "gitBlobSha": "30f88bd4edf5b94eafe93a49a8d71d477a67b6ee",
+      "sha256": "e52c1c1c103d8037aefbba605ff813726925b5ac26cce19b7bd038d8ce9f1c41"
+    },
+    {
+      "path": "assets/chanced12.glb",
+      "bytes": 2242516,
+      "gitBlobSha": "2ab3c02c50dbf7b1806cf53b12fc51c3898cb0e5",
+      "sha256": "aa975dee5b489048a316ee45429fa71ede8d6b30ff6d0378a0a267d8b67c33de"
+    },
+    {
+      "path": "assets/chanced14.glb",
+      "bytes": 2600892,
+      "gitBlobSha": "4c2ff8363de6048bcdf6a17d25439b1f97544f51",
+      "sha256": "46769b334f5295b9091af002bc3197fb890b63a34516cd7f6cd5b52bb3364976"
+    },
+    {
+      "path": "assets/chanced16.glb",
+      "bytes": 2705804,
+      "gitBlobSha": "00b672a7ae58fff4e387cd80df710a14077a5f08",
+      "sha256": "651f696afe15520da13bb5a75015abae8baaa2874cc0a1f9cb4f8eb77e4408bb"
+    },
+    {
+      "path": "assets/chanced20.glb",
+      "bytes": 3122500,
+      "gitBlobSha": "8a839e2f37293ca402357f9b697fec1e2bbd76fc",
+      "sha256": "75621b6dae5bd8489e594a5777efdd86054042613379a01ba0a6e6091ae7adff"
+    },
+    {
+      "path": "assets/chanced24.glb",
+      "bytes": 3995852,
+      "gitBlobSha": "07d056494bf7531916bdd64df18b4c199cf68c03",
+      "sha256": "50b15db64b3bb05026f30649d117debd11bc6b603dbc7f7d751e3a7608cddd54"
+    },
+    {
+      "path": "assets/chanced2c.glb",
+      "bytes": 1526640,
+      "gitBlobSha": "969fd40729735e3f2ab67871a17378a466b94822",
+      "sha256": "5c841b968f02fa03034258915b5ef1c538ca3b1e34d8231592678a7b7c8ddd62"
+    },
+    {
+      "path": "assets/chanced30.glb",
+      "bytes": 5138328,
+      "gitBlobSha": "78fc0f24b5c34e79e9e406cd68e50bdd462125f9",
+      "sha256": "014f47f3d9cccbe018ec02c0a34d3b9ffe10d7e14f04d0e53d46ff2279ccb0f2"
+    },
+    {
+      "path": "assets/chanced4.glb",
+      "bytes": 2356180,
+      "gitBlobSha": "26ca3756d629ec6196bb1f433affb0e38ed8ad68",
+      "sha256": "67144429c76dec7941d929ac4f882ec3fa36efbe015bc032a9f9b6301e4c8758"
+    },
+    {
+      "path": "assets/chanced5.glb",
+      "bytes": 2449440,
+      "gitBlobSha": "bdbca2f21ec73df5ca9b6fccbf041f8e7d262359",
+      "sha256": "941b53cba79a2759c6d8a270c117eb7086c27e8566a807efeaac94d3fb550b96"
+    },
+    {
+      "path": "assets/chanced6.glb",
+      "bytes": 1152344,
+      "gitBlobSha": "9c30d4357ebf4d724e74dac19ac9333e95651d8d",
+      "sha256": "286013fd4384e81922ea660dd67b45ae876d267fb862da197428fb762f73ef0d"
+    },
+    {
+      "path": "assets/chanced6f.glb",
+      "bytes": 1526640,
+      "gitBlobSha": "969fd40729735e3f2ab67871a17378a466b94822",
+      "sha256": "5c841b968f02fa03034258915b5ef1c538ca3b1e34d8231592678a7b7c8ddd62"
+    },
+    {
+      "path": "assets/chanced7.glb",
+      "bytes": 2603544,
+      "gitBlobSha": "54cedb1ce8e34d8f9cf90e55406fd0536cee00d7",
+      "sha256": "1b64b204c8049758ae90be0def451d58e935d3958fb96b084190cda06f7720c1"
+    },
+    {
+      "path": "assets/chanced8.glb",
+      "bytes": 2285216,
+      "gitBlobSha": "1a4901c83fdd648fc436e52b10633b5d441ee114",
+      "sha256": "df9723ed66b7cb22cf5d351dad7f5f92f94f31116ee8011cff994aa85337d386"
+    },
+    {
+      "path": "assets/dc.glb",
+      "bytes": 220428,
+      "gitBlobSha": "742b9dc85ebc2df0d48598ccf8004e8472d3b3cb",
+      "sha256": "d33fe851b53f93034181b6da53df0e7490903b93c767d0383c24ff833ffb279d"
+    },
+    {
+      "path": "assets/df.glb",
+      "bytes": 1069264,
+      "gitBlobSha": "d3a63eb32acb3d3b18e1e030e9eee781ea951375",
+      "sha256": "2018d2cdf6b31b83aab8bf5f860c4bc1ae3bfd0a397408cc1a8d020996b99285"
+    },
+    {
+      "path": "assets/textures/zr-arcane-sigil.webp",
+      "bytes": 51804,
+      "gitBlobSha": "db9f94d9c9713bc4048f5063976939b2dfadf377",
+      "sha256": "093e7d1e0ca2f2371924179198ceb07950b6d013c59d7ed38e9d6706a0e98a9d"
+    },
+    {
+      "path": "assets/textures/zr-relic-veins.webp",
+      "bytes": 52308,
+      "gitBlobSha": "e1ee5e7c7883195222290a1f652136940eeae8d4",
+      "sha256": "1aac17e94add49d54e920bf1cb94a2b36f73072f75f228d438c2212ef23ee42b"
+    },
+    {
+      "path": "assets/textures/zr-runic-hexes.webp",
+      "bytes": 35062,
+      "gitBlobSha": "10e1970708533912ead5c790932eb6100387da82",
+      "sha256": "04eb9af6d7dc622e511f75f6ea8b39ad57b66b6df3eaae791bc1bbd6e2313f95"
+    },
+    {
+      "path": "module.json",
+      "bytes": 666,
+      "gitBlobSha": "3b3b50b2541b9639ce59594788f4d9b0d7f38d62",
+      "sha256": "8f97078709804bd570fe492c2fa9526e995cdbee76e140f813fe00db5a2f6cf7"
+    },
+    {
+      "path": "scripts/zft-dice.js",
+      "bytes": 11874,
+      "gitBlobSha": "c0bc53facdad08f2721800822ca2a60d9a69d5c1",
+      "sha256": "003364ee4c97f7807ddea6ff26acb1c2ad2ca418cfc866c11fa007f7f3fe7fde"
+    }
+  ],
+  "upstream": {
+    "repository": "https://gitlab.com/riccisi/foundryvtt-dice-so-nice",
+    "tag": "6.4.5",
+    "annotatedTag": "cd3d916a1eb7e583e802a1294076a6e68bdb524f",
+    "commit": "b365efc7433eb2db2ccbd91da2029ac6c8b78ed5",
+    "probe": {
+      "status": "PASS",
+      "vendor": "Dice So Nice 6.4.5",
+      "method": "selected exact vendor class methods with mocked platform/graphics/loading/role registry",
+      "upstreamFiles": [
+        {
+          "path": "module/DiceSystem.js",
+          "sha256": "bfd5236c326920e8e1ddb4719589a946abd2da97b45868e9be4369a74cb87ce4",
+          "gitBlobSha": "6568b4817d08146065469f75e52e543141ea6de6"
+        },
+        {
+          "path": "module/engine/DicePreset.js",
+          "sha256": "ce787c3acf46da957be1676c3d5c11bf982a877f3432774fa82f245e730853a2",
+          "gitBlobSha": "d8f835c056a2aa7e819207cda14147cc4535cfb4"
+        },
+        {
+          "path": "module/engine/DiceDefaultPresets.js",
+          "sha256": "92d84eab8654a205c038bf1b57e12d7c36e6b66c9a4bfcc06afcad0cb804e4db",
+          "gitBlobSha": "0e157ff771ac55c02d76b959f6352006a0382e7a"
+        },
+        {
+          "path": "module/engine/DiceFactory.js",
+          "sha256": "da5690202024dc0e15a5548437fc075092ce88f98e65ab17d432b99c933fe9f2",
+          "gitBlobSha": "d78b7787e941173f53f5a87751a678dfa3ce0ab3"
+        },
+        {
+          "path": "module/Dice3D.js",
+          "sha256": "bc56fec3918ee33cb639385f3b783e3ea51c1f1fd859433f66d5228d4e22ccdf",
+          "gitBlobSha": "4e249dcc31738ea0c99c74f71beadde3427909f9"
+        }
+      ],
+      "registeredSystems": 2,
+      "registeredPresets": 32,
+      "themes": 4,
+      "textures": 3,
+      "rainbowTypes": 13,
+      "legacyCoinFateUntinted": true,
+      "savedUserAppearanceUnchanged": true,
+      "originalParity": "PASS: original v1.4.2 and candidate produce identical presets/themes/role defaults/colors with DSN 6.4.5 methods",
+      "liveFoundry": "NOT TESTED"
+    }
+  },
+  "assetChecks": {
+    "models": [
+      {
+        "path": "assets/2d.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced10.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced10x2.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced12.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced14.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced16.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced20.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced24.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced2c.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced30.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced4.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced5.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced6.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced6f.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced7.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/chanced8.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/dc.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      },
+      {
+        "path": "assets/df.glb",
+        "version": 2,
+        "meshes": 1,
+        "materials": 1,
+        "embeddedImages": 1,
+        "externalUris": []
+      }
+    ],
+    "textures": [
+      {
+        "path": "assets/textures/zr-arcane-sigil.webp",
+        "format": "WEBP",
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "path": "assets/textures/zr-relic-veins.webp",
+        "format": "WEBP",
+        "size": [
+          256,
+          256
+        ]
+      },
+      {
+        "path": "assets/textures/zr-runic-hexes.webp",
+        "format": "WEBP",
+        "size": [
+          256,
+          256
+        ]
+      }
+    ],
+    "allAssetsValid": true
+  },
+  "target": {
+    "foundry": "14.371",
+    "node": "24.22.3",
+    "dnd5e": "6.1.1",
+    "dice-so-nice": "6.4.5",
+    "dae": "14.6.10",
+    "midi-qol": "14.7.1",
+    "cat": "0.1.11",
+    "chris-premades": "2.1.11 V14 beta",
+    "socketlib": "1.1.4",
+    "lib-wrapper": "1.13.5.1"
+  },
+  "systemIndependent": true,
+  "githubWrites": [],
+  "deployed": false,
+  "liveAcceptance": "NOT TESTED",
+  "preservation": [
+    "Both system IDs/names",
+    "All 32 presets",
+    "All four colorsets and three texture IDs",
+    "All 18 GLB and three WebP files unchanged",
+    "All per-die colors and label maps",
+    "Coin/Fate materials",
+    "Existing saved user DSN appearances/roles",
+    "Original V13 branches/history"
+  ],
+  "changes": [
+    "V14 candidate version and compatibility range",
+    "ES module entrypoint isolates module constants",
+    "DSN minimum 6.4.5",
+    "Supported preferred mode replaces force with equivalent DSN 6.4.5 basic-role defaults",
+    "Catch asynchronous colorset registration failures without delaying synchronous presets"
+  ]
+}

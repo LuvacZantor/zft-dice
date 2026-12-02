@@ -1,5 +1,5 @@
 const MODULE_ID = "zft-dice";
-const VERSION = "1.4.2";
+const VERSION = "14.0.0-dev.1";
 
 console.log(`[ZFT] 🎲 v${VERSION} | ZFT Dice module script loaded`);
 
@@ -173,6 +173,21 @@ function hasDiceTerm(type) {
   return !Number.isNaN(Number(denominator)) || Boolean(CONFIG?.Dice?.terms?.[denominator]);
 }
 
+// DSN 6.4.5 registers a colorset before awaiting font loading. Keep that
+// synchronous registration while observing its Promise for later failures.
+function registerColorset(dice3d, colorset) {
+  try {
+    console.log(`[ZFT] 🎨 v${VERSION} | Registering colorset ${colorset.name}`);
+    Promise.resolve(dice3d.addColorset(colorset)).then(() => {
+      console.log(`[ZFT] ✅ v${VERSION} | Registered colorset ${colorset.name}`);
+    }).catch((error) => {
+      console.error(`[ZFT] ❌ v${VERSION} | Failed registering colorset ${colorset.name}`, error);
+    });
+  } catch (error) {
+    console.error(`[ZFT] ❌ v${VERSION} | Failed registering colorset ${colorset.name}`, error);
+  }
+}
+
 function registerStaticRealmsThemes(dice3d) {
   if (!dice3d?.addColorset) {
     console.warn(`[ZFT] ⚠️ v${VERSION} | Dice So Nice colorset API unavailable; skipping static Realms themes`);
@@ -180,14 +195,7 @@ function registerStaticRealmsThemes(dice3d) {
   }
 
   for (const colorset of STATIC_REALMS_COLORSETS) {
-    try {
-      console.log(`[ZFT] 🎨 v${VERSION} | Registering colorset ${colorset.name}`);
-      // addColorset performs the colorset registration synchronously before its Promise resolves.
-      dice3d.addColorset(colorset);
-      console.log(`[ZFT] ✅ v${VERSION} | Registered colorset ${colorset.name}`);
-    } catch (error) {
-      console.error(`[ZFT] ❌ v${VERSION} | Failed registering colorset ${colorset.name}`, error);
-    }
+    registerColorset(dice3d, colorset);
   }
 }
 
@@ -240,13 +248,7 @@ async function registerRealmsThemes(dice3d) {
   }
 
   for (const colorset of REALMS_COLORSETS) {
-    try {
-      console.log(`[ZFT] 🎨 v${VERSION} | Registering colorset ${colorset.name}`);
-      dice3d.addColorset(colorset);
-      console.log(`[ZFT] ✅ v${VERSION} | Registered colorset ${colorset.name}`);
-    } catch (error) {
-      console.error(`[ZFT] ❌ v${VERSION} | Failed registering colorset ${colorset.name}`, error);
-    }
+    registerColorset(dice3d, colorset);
   }
 }
 
@@ -254,7 +256,9 @@ function registerSystem(dice3d, system) {
   const { id, name, presets } = system;
 
   try {
-    dice3d.addSystem({ id, name }, "force");
+    // In DSN 6.4.5 any non-default mode supplies a basic-role default.
+    // Use its supported legacy spelling; retain the existing default behavior.
+    dice3d.addSystem({ id, name }, "preferred");
     console.log(`[ZFT] ✅ v${VERSION} | ${name} system registered`, {
       systemId: id,
       presetCount: presets.length
