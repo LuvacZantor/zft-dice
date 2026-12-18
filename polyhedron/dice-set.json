@@ -1,0 +1,164 @@
+{
+  "sets": [
+    {
+      "id": "zr-classic-rainbow-dsn",
+      "name": "ZR Classic Rainbow (DSN)",
+      "version": "1.0.0-dev.3",
+      "dice": {
+        "d2": {
+          "model": "models/coin.glb",
+          "layout": "dsn"
+        },
+        "d4": {
+          "model": "models/classic-rainbow/d4.glb",
+          "layout": "dsn"
+        },
+        "d6": {
+          "model": "models/classic-rainbow/d6.glb",
+          "layout": "dsn"
+        },
+        "d8": {
+          "model": "models/classic-rainbow/d8.glb",
+          "layout": "dsn"
+        },
+        "d10": {
+          "model": "models/classic-rainbow/d10.glb",
+          "layout": "dsn"
+        },
+        "d100": {
+          "model": "models/classic-rainbow/d100.glb",
+          "layout": "dsn"
+        },
+        "d12": {
+          "model": "models/classic-rainbow/d12.glb",
+          "layout": "dsn"
+        },
+        "d20": {
+          "model": "models/classic-rainbow/d20.glb",
+          "layout": "dsn"
+        }
+      },
+      "base": "lime-rubber-ball"
+    },
+    {
+      "id": "zr-hexbound-slate-dsn",
+      "name": "ZR Hexbound Slate (DSN)",
+      "version": "1.0.0-dev.3",
+      "dice": {
+        "d2": {
+          "model": "models/coin.glb",
+          "layout": "dsn"
+        },
+        "d4": {
+          "model": "models/hexbound-slate/d4.glb",
+          "layout": "dsn"
+        },
+        "d6": {
+          "model": "models/hexbound-slate/d6.glb",
+          "layout": "dsn"
+        },
+        "d8": {
+          "model": "models/hexbound-slate/d8.glb",
+          "layout": "dsn"
+        },
+        "d10": {
+          "model": "models/hexbound-slate/d10.glb",
+          "layout": "dsn"
+        },
+        "d100": {
+          "model": "models/hexbound-slate/d100.glb",
+          "layout": "dsn"
+        },
+        "d12": {
+          "model": "models/hexbound-slate/d12.glb",
+          "layout": "dsn"
+        },
+        "d20": {
+          "model": "models/hexbound-slate/d20.glb",
+          "layout": "dsn"
+        }
+      },
+      "base": "gunsmiths-grey"
+    },
+    {
+      "id": "zr-ember-relic-dsn",
+      "name": "ZR Ember Relic (DSN)",
+      "version": "1.0.0-dev.3",
+      "dice": {
+        "d2": {
+          "model": "models/coin.glb",
+          "layout": "dsn"
+        },
+        "d4": {
+          "model": "models/ember-relic/d4.glb",
+          "layout": "dsn"
+        },
+        "d6": {
+          "model": "models/ember-relic/d6.glb",
+          "layout": "dsn"
+        },
+        "d8": {
+          "model": "models/ember-relic/d8.glb",
+          "layout": "dsn"
+        },
+        "d10": {
+          "model": "models/ember-relic/d10.glb",
+          "layout": "dsn"
+        },
+        "d100": {
+          "model": "models/ember-relic/d100.glb",
+          "layout": "dsn"
+        },
+        "d12": {
+          "model": "models/ember-relic/d12.glb",
+          "layout": "dsn"
+        },
+        "d20": {
+          "model": "models/ember-relic/d20.glb",
+          "layout": "dsn"
+        }
+      },
+      "base": "druids-heartwood"
+    },
+    {
+      "id": "zr-verdigris-sigil-dsn",
+      "name": "ZR Verdigris Sigil (DSN)",
+      "version": "1.0.0-dev.3",
+      "dice": {
+        "d2": {
+          "model": "models/coin.glb",
+          "layout": "dsn"
+        },
+        "d4": {
+          "model": "models/verdigris-sigil/d4.glb",
+          "layout": "dsn"
+        },
+        "d6": {
+          "model": "models/verdigris-sigil/d6.glb",
+          "layout": "dsn"
+        },
+        "d8": {
+          "model": "models/verdigris-sigil/d8.glb",
+          "layout": "dsn"
+        },
+        "d10": {
+          "model": "models/verdigris-sigil/d10.glb",
+          "layout": "dsn"
+        },
+        "d100": {
+          "model": "models/verdigris-sigil/d100.glb",
+          "layout": "dsn"
+        },
+        "d12": {
+          "model": "models/verdigris-sigil/d12.glb",
+          "layout": "dsn"
+        },
+        "d20": {
+          "model": "models/verdigris-sigil/d20.glb",
+          "layout": "dsn"
+        }
+      },
+      "base": "verde-antique"
+    }
+  ]
+}

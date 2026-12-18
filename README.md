@@ -1,5 +1,12 @@
 # ZFT Dice 14.0.0-dev.1
 
+## Polyhedron manual imports
+
+The [Polyhedron pack](polyhedron/README.md) contains the four Zantor's Realms looks as a separate manual import workflow. Use the generated pack with Polyhedron 1.0.0. It works independently of the ZFT helper module and Dice So Nice at runtime. Keep the extracted models under Foundry User Data in `Data/dice/zr-realms-dsn/`.
+
+The [development handoff](docs/DEVELOPMENT_HANDOFF.md) covers the local build, checks and Fate die limitations. The module version and installation instructions below still apply to Dice So Nice.
+
+
 Complete V14 test candidate. Target: Foundry 14.371 and Dice So Nice 6.4.5; intended test-world system D&D5e 6.1.1. This is a system-independent graphics pack. Live Foundry rendering/acceptance is pending, so the manifest does not yet claim a verified V14 build.
 
 Based on existing `develop-v14@0160ecccc0430c077e2b7d1170565d43bdbecd71`, the preserved V13 version 1.4.2. All 18 GLB models and three WebP textures remain byte-identical. Both system names/IDs, four themes, label/shape maps and Rainbow colors are retained. No ZFT Tools dependency, extra toolbar or changes to rolling mechanics are added.

@@ -1,5 +1,31 @@
 # ZFT Dice 14.0.0-dev.1 development handoff
 
+## Polyhedron import checkpoint, December 18, 2026
+
+The standalone pack is `zr-realms-dsn-v1.0.0-dev.3.zip`. The working source baseline is `c35089757b4b05cc8576f6cd8c1adb5e28005cd7`. Preserve both Dice So Nice systems, all 18 original GLBs, the three textures, the manifest and the existing module packaging workflow. No helper module is needed. Never delete the imported models when removing the helper.
+
+### Local pack build
+
+Use a clean checkout on Linux with Python 3.11 or later and Node 24.24.0. Install P052 Roman and Liberation Sans Regular at the paths checked in `polyhedron/export.cjs` (Debian packages fonts-urw-base35 and fonts-liberation). Provide the original trusted Dice So Nice 6.4.6 and Polyhedron 1.0.0 ZIPs including source maps. The builder checks the exact archive hashes in `build.py` before executing selected upstream code in a temporary directory. A repack or version change requires reviewing those sources and the validation probe first.
+
+Run from the repository root with an empty output location. The builder refuses to overwrite the ZIP.
+
+```sh
+npm install --prefix polyhedron --no-save --no-package-lock @napi-rs/canvas@0.1.100
+python3 polyhedron/build.py /path/to/dice-so-nice.zip /path/to/polyhedron-3d-dice.zip
+```
+
+Keep node_modules, the original archives, generated models and build ZIP local. The pack is for local testing. Third party asset redistribution rights have not been verified. Only the source definitions and tooling belong in this checkpoint.
+
+### Preservation and tests
+
+The build reads the existing colorsets, palette and artwork. It uses original geometry and texture coordinates, preserves the Hexbound border crop and shares one byte-identical dc.glb. The four stable IDs in `polyhedron/dice-set.json` allow reimport. The individual manifests are generated from the combined one.
+
+A clean staged build reproduced all 36 extracted files byte for byte, including the 29 unique GLB files. The validator uses selected Polyhedron parser and orientation functions with a simulated environment. It checked 72 result orientations per set through both combined and separate manifests. ZIP timestamps and ordering can differ.
+
+The owner reported good visual results for the numbered dice. Polyhedron 1.0.0 discards df model entries. Each base theme supplies the native Fate die and any uncovered shapes. Full color Fate decals remain experimental and are excluded. Live acceptance of the combined dev.3 import, Fate styling, save and reload, and another client's view is pending. Check the d4 tip, percentile tens, coin faces and Fate symbols against chat. To roll back, reimport the previous packs from their original paths. No release or deployment accompanies this checkpoint.
+
+
 Prepared December 2, 2026, America/New_York. Local V14 test candidate; not live verified or released.
 
 ## Baseline
